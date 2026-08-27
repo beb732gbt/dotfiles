@@ -1,23 +1,18 @@
-# Homebrew Bundle
-# Run `brew bundle` from this directory
-
+# Homebrew bundle for a fresh macOS setup
 tap "homebrew/bundle"
-tap "homebrew/cask"
 
+# Core CLI tools
 brew "git"
+brew "zsh"
+brew "fzf"
+brew "ripgrep"
+brew "fd"
+
+# Node.js ecosystem
 brew "node"
 brew "pnpm"
-brew "python"
-brew "ripgrep"
-brew "fzf"
-brew "zsh-autosuggestions"
-brew "zsh-syntax-highlighting"
-brew "neovim"
-brew "tmux"
 
+# macOS apps
 cask "visual-studio-code"
 cask "iterm2"
-cask "docker"
 cask "raycast"
-cask "google-chrome"
-cask "slack"
